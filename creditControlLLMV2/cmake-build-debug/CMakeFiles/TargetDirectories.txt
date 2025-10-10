@@ -1,3 +1,0 @@
-/mnt/mynewdisk/lpy/creditControlLLM/cmake-build-debug/CMakeFiles/creditControlLLM.dir
-/mnt/mynewdisk/lpy/creditControlLLM/cmake-build-debug/CMakeFiles/edit_cache.dir
-/mnt/mynewdisk/lpy/creditControlLLM/cmake-build-debug/CMakeFiles/rebuild_cache.dir
